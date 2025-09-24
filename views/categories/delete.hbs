@@ -1,0 +1,7 @@
+<h2>Eliminar Categoría</h2>
+<p>¿Está seguro que desea eliminar esta categoría?</p>
+<p><strong>{{category.name}}</strong></p>
+<form action="/categories/delete/{{category.id}}" method="POST">
+  <a href="/categories" class="btn btn-secondary">Cancelar</a>
+  <button type="submit" class="btn btn-danger">Eliminar</button>
+</form>

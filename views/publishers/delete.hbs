@@ -1,0 +1,7 @@
+<h2>Eliminar Editorial</h2>
+<p>¿Está seguro que desea eliminar esta editorial?</p>
+<p><strong>{{publisher.name}}</strong></p>
+<form action="/publishers/delete/{{publisher.id}}" method="POST">
+  <a href="/publishers" class="btn btn-secondary">Cancelar</a>
+  <button type="submit" class="btn btn-danger">Eliminar</button>
+</form>

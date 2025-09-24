@@ -1,0 +1,35 @@
+<h2>Libros</h2>
+
+<a href="/books/create" class="btn btn-primary mb-3">Crear nuevo libro</a>
+
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th>Portada</th>
+      <th>Título</th>
+      <th>Año</th>
+      <th>Categoría</th>
+      <th>Autor</th>
+      <th>Editorial</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each books}}
+      <tr>
+        <td>
+          <img src="/uploads/{{coverImage}}" alt="Portada" width="80">
+        </td>
+        <td>{{title}}</td>
+        <td>{{year}}</td>
+        <td>{{Category.name}}</td>
+        <td>{{Author.name}}</td>
+        <td>{{Publisher.name}}</td>
+        <td>
+          <a href="/books/edit/{{id}}" class="btn btn-warning btn-sm">Editar</a>
+          <a href="/books/delete/{{id}}" class="btn btn-danger btn-sm">Eliminar</a>
+        </td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>

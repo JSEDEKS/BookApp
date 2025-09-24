@@ -1,0 +1,53 @@
+<h2>Editar Libro</h2>
+
+<form action="/books/edit/{{book.id}}" method="POST" enctype="multipart/form-data">
+  <div class="form-group">
+    <label>Título</label>
+    <input type="text" name="title" class="form-control" value="{{book.title}}" required>
+  </div>
+
+  <div class="form-group">
+    <label>Año de publicación</label>
+    <input type="number" name="year" class="form-control" value="{{book.year}}" required>
+  </div>
+
+  <div class="form-group">
+    <label>Imagen actual:</label><br>
+    <img src="/uploads/{{book.coverImage}}" width="100" class="mb-2">
+  </div>
+
+  <div class="form-group">
+    <label>Nueva portada (opcional)</label>
+    <input type="file" name="coverImage" class="form-control" accept="image/*">
+  </div>
+
+  <div class="form-group">
+    <label>Categoría</label>
+    <select name="categoryId" class="form-control" required>
+      {{#each categories}}
+        <option value="{{id}}" {{#ifCond id ../book.categoryId}}selected{{/ifCond}}>{{name}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Autor</label>
+    <select name="authorId" class="form-control" required>
+      {{#each authors}}
+        <option value="{{id}}" {{#ifCond id ../book.authorId}}selected{{/ifCond}}>{{name}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Editorial</label>
+    <select name="publisherId" class="form-control" required>
+      {{#each publishers}}
+        <option value="{{id}}" {{#ifCond id ../book.publisherId}}selected{{/ifCond}}>{{name}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <a href="/books" class="btn btn-secondary">Volver</a>
+  <button type="submit" class="btn btn-primary">Guardar cambios</button>
+</form>

@@ -1,0 +1,13 @@
+<h2>{{book.title}}</h2>
+<img src="/uploads/{{book.coverImage}}" width="150" class="mb-3" alt="Portada del libro">
+
+<ul class="list-group mb-3">
+  <li class="list-group-item"><strong>Año de publicación:</strong> {{book.year}}</li>
+  <li class="list-group-item"><strong>Categoría:</strong> {{book.Category.name}}</li>
+  <li class="list-group-item"><strong>Autor:</strong> {{book.Author.name}}</li>
+  <li class="list-group-item"><strong>Editorial:</strong> {{book.Publisher.name}}</li>
+  <li class="list-group-item"><strong>País:</strong> {{book.Publisher.country}}</li>
+  <li class="list-group-item"><strong>Teléfono:</strong> {{book.Publisher.phone}}</li>
+</ul>
+
+<a href="/" class="btn btn-secondary">Volver al inicio</a>

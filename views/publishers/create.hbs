@@ -1,0 +1,21 @@
+<h1>Crear Nueva Editorial</h1>
+
+<form action="/publishers/create" method="POST" class="mt-4">
+  <div class="mb-3">
+    <label for="name" class="form-label">Nombre</label>
+    <input type="text" class="form-control" id="name" name="name" placeholder="Nombre de la editorial" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="phone" class="form-label">Teléfono</label>
+    <input type="text" class="form-control" id="phone" name="phone" placeholder="Teléfono de contacto" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="country" class="form-label">País</label>
+    <input type="text" class="form-control" id="country" name="country" placeholder="País de la editorial" required>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Crear Editorial</button>
+  <a href="/publishers" class="btn btn-secondary ms-2">Cancelar</a>
+</form>

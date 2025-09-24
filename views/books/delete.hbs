@@ -1,0 +1,7 @@
+<h2>Eliminar Libro</h2>
+<p>¿Está seguro que desea eliminar este libro?</p>
+<p><strong>{{book.title}}</strong></p>
+<form action="/books/delete/{{book.id}}" method="POST">
+  <a href="/books" class="btn btn-secondary">Cancelar</a>
+  <button type="submit" class="btn btn-danger">Eliminar</button>
+</form>

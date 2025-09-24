@@ -1,0 +1,7 @@
+<h2>Eliminar Autor</h2>
+<p>¿Está seguro que desea eliminar este autor?</p>
+<p><strong>{{author.name}}</strong></p>
+<form action="/authors/delete/{{author.id}}" method="POST">
+  <a href="/authors" class="btn btn-secondary">Cancelar</a>
+  <button type="submit" class="btn btn-danger">Eliminar</button>
+</form>

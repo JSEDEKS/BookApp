@@ -1,0 +1,25 @@
+<h2>Categorías</h2>
+<a href="/categories/create" class="btn btn-primary mb-3">Crear nueva categoría</a>
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Descripción</th>
+      <th>Cantidad de libros</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each categories}}
+      <tr>
+        <td>{{name}}</td>
+        <td>{{description}}</td>
+        <td>{{books.length}}</td>
+        <td>
+          <a href="/categories/edit/{{id}}" class="btn btn-warning btn-sm">Editar</a>
+          <a href="/categories/delete/{{id}}" class="btn btn-danger btn-sm">Eliminar</a>
+        </td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>

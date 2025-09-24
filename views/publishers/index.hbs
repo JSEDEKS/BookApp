@@ -1,0 +1,29 @@
+<h1 class="mb-4">Editoriales</h1>
+
+<a href="/publishers/create" class="btn btn-success mb-3">Agregar nueva editorial</a>
+
+{{#if publishers.length}}
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    {{#each publishers}}
+      <div class="col">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">{{this.name}}</h5>
+            <p class="card-text">
+              <strong>Teléfono:</strong> {{this.phone}}<br>
+              <strong>País:</strong> {{this.country}}
+            </p>
+          </div>
+          <div class="card-footer d-flex justify-content-between">
+            <a href="/publishers/{{this.id}}/edit" class="btn btn-sm btn-primary">Editar</a>
+            <form action="/publishers/{{this.id}}?_method=DELETE" method="POST">
+              <button type="submit" class="btn btn-sm btn-danger">Eliminar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+{{else}}
+  <div class="alert alert-info">No hay editoriales registradas.</div>
+{{/if}}

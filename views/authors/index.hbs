@@ -1,0 +1,25 @@
+<h2>Autores</h2>
+<a href="/authors/create" class="btn btn-primary mb-3">Crear nuevo autor</a>
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Email</th>
+      <th>Cantidad de libros</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each authors}}
+      <tr>
+        <td>{{name}}</td>
+        <td>{{email}}</td>
+        <td>{{books.length}}</td>
+        <td>
+          <a href="/authors/edit/{{id}}" class="btn btn-warning btn-sm">Editar</a>
+          <a href="/authors/delete/{{id}}" class="btn btn-danger btn-sm">Eliminar</a>
+        </td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>
